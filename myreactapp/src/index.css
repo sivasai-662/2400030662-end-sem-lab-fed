@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Timetable</title>
+  <style>
+    html, body { 
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh; 
+      background-color: #f0f0f0;
+    }
+    .header {
+      height: 60px;
+      background-color: #4c84af;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .mainSection {
+      flex: 1;
+      background-color: #ffffff;
+      padding: 20px;
+      overflow-y: auto; 
+    }
+    .footer {
+      height: 40px;
+      background-color: #4CAF50;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #4CAF50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">Class Timetable</div>
+    <div class="mainSection">
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>9:00 - 10:00</th>
+          <th>10:00 - 11:00</th>
+          <th>11:00 - 12:00</th>
+          <th>1:00 - 2:00</th>
+          <th>2:00 - 3:00</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Math</td>
+          <td>English</td>
+          <td>Physics</td>
+          <td>Chemistry</td>
+          <td>Sports</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>   

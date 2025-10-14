@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Flexbox Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      flex: 1;
+      background-color:  #f4f4f4;
+      padding: 20px;
+    }
+
+    .main {
+      flex: 3;
+      background-color: #ffffff;
+      padding: 20px;
+    }
+
+    /* Responsive: Stack vertically on small screens */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .sidebar,
+      .main {
+        flex: 1 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="sidebar">
+      <h2>Sidebar (25%)</h2>
+      <p>This is the left sidebar.</p>
+    </div>
+
+    <div class="main">
+      <h2>Main Content (75%)</h2>
+      <p>This is the main content area.</p>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Table</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="E4.css">
+</head>
+<body>
+
+<h2>Product Table</h2>
+
+<table>
+    <thead class="sticky">
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Buy</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Item 1</td>
+            <td>$10</td>
+            <td class="buynow">Buy Now</td>
+        </tr>
+        <tr>
+            <td>Item 2</td>
+            <td>$15</td>
+            <td class="buynow">Buy Now</td>
+        </tr>
+        <tr>
+            <td>Item 3</td>
+            <td>$20</td>
+            <td class="buynow">Buy Now</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

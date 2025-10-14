@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Date and Time</title>
+    </head>
+    <body>
+        <h1>Date and Time Demo</h1>
+        <button id="datebtn" oneclick="showdate()">show Date</button><br><br>
+        <button id="datebtn" oneclick="showdate()">show Time</button><br><br>
+        <p id="date"></p>
+        <p id="time"></p>
+        <script>
+            function showdate(){
+                let nowdate=new Date();
+                document.getElementById("date").innerHTML="curren Date: "+nowdate.toDateString();
+            }
+            function showtime(){
+                let nowtime=new Time();
+                document.getElementById("time").innerHTML="curren Time: "+nowdate.toTimeString();
+            }
+        </script>
+    </body>
+</html>

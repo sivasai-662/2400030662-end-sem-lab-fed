@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelStay+ Prototype</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #fafafa;
+    }
+
+    /* Header */
+    header {
+      background:  #2196f3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 60px 20px;
+      background: url("https://source.unsplash.com/1600x600/?travel,nature") no-repeat center/cover;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4); /* dark overlay */
+      z-index: 0;
+    }
+    .hero h2, .hero input, .hero button {
+      position: relative;
+      z-index: 1;
+    }
+    .hero h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+    .hero input {
+      padding: 12px;
+      width: 250px;
+      border: none;
+      border-radius: 4px;
+      outline: none;
+    }
+    .hero button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 4px;
+      background: #ff9800;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #e68900;
+    }
+
+    /* Sections */
+    .section {
+      padding: 40px 20px;
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    .homestays-section {
+      background-color: #e8f5e9; /* light green */
+    }
+    .guides-section {
+      background-color: #fff3e0; /* soft cream */
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 15px;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 10px 0;
+      color: #2196f3;
+    }
+    .card p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    .card button {
+      margin: 10px 0;
+      padding: 10px 18px;
+      border: none;
+      background: #4caf50;
+      color: white;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background: #388e3c;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>TravelStay+</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Homestays</a>
+      <a href="#">Attractions</a>
+      <a href="#">Guides</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Find Affordable Homestays & Top Attractions</h2>
+    <input type="text" placeholder="Search city...">
+    <button>Search</button>
+  </section>
+
+  <!-- Homestay Section -->
+  <section class="section homestays-section">
+    <h2>Popular Homestays</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="C:\Users\bsiva\Downloads\mountain retreat.jpeg" alt="Mountain Stay">
+        <h3>Mountain Retreat</h3>
+        <p>₹1800/night • ⭐️ 4.7</p>
+        <button>Book Now</button>
+      </div>
+      <div class="card">
+        <img src="C:\Users\bsiva\Downloads\sunny beach.jpeg" alt="Beach Villa">
+        <h3>Sunny Beach Villa</h3>
+        <p>₹2700/night • ⭐️ 4.9</p>
+        <button>Book Now</button>
+      </div>
+      <div class="card">
+        <img src="C:\Users\bsiva\Downloads\city stay.jpeg" alt="City Stay">
+        <h3>Urban City Stay</h3>
+        <p>₹1400/night • ⭐️ 4.4</p>
+        <button>Book Now</button>
+      </div>
+      <div class="card">
+        <img src="C:\Users\bsiva\Downloads\forest stay.jpeg" alt="Forest Stay">
+        <h3>Forest Cottage</h3>
+        <p>₹1600/night • ⭐️ 4.6</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Guides Section -->
+  <section class="section guides-section">
+    <h2>Local Guides</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Rahul Sharma</h3>
+        <p>📞 +91 98765 43210</p>
+        <p>Expert in mountain trekking</p>
+      </div>
+      <div class="card">
+        <h3>Arun</h3>
+        <p>📞 +91 91234 56789</p>
+        <p>Beach and water sports guide</p>
+      </div>
+      <div class="card">
+        <h3>Amit Verma</h3>
+        <p>📞 +91 99887 66554</p>
+        <p>City tours and cultural insights</p>
+      </div>
+      <div class="card">
+        <h3>Priya Singh</h3>
+        <p>📞 +91 98712 34567</p>
+        <p>Forest trails and wildlife guide</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 TravelStay+. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

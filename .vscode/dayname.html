@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Day Name</title>
+        <script>
+            function getDayName() {
+                let dayNumber = document.getElementById("dayNumber").value;
+                let dayName = "";
+                switch (parseInt(dayNumber)) {
+                    case 1:
+                        dayName = "Sunday";
+                        break;
+                    case 2:
+                        dayName = "Monday";
+                        break;
+                    case 3:
+                        dayName = "Tuesday";
+                        break;
+                    case 4:
+                        dayName = "Wednesday";
+                        break;
+                    case 5:
+                        dayName = "Thursday";
+                        break;
+                    case 6:
+                        dayName = "Friday";
+                        break;
+                    case 7:
+                        dayName = "Saturday";
+                        break;
+                    default:
+                        dayName = "Invalid! Please enter a number between 1 and 7.";
+                }
+                document.getElementById("result").innerText = dayName;
+            }
+        </script>
+    </head>
+    <body>
+        <h2>Day Name</h2>
+        <input type="number" id="dayNumber" placeholder="Enter day number (1-7)">
+        <br><br>
+        <button onclick="getDayName()">Get Day</button>
+        <p id="result"></p>
+    </body>
+</html>
